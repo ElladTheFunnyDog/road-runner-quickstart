@@ -1,6 +1,6 @@
 package org.firstinspires.ftc.robotcontroller.external.samples;
 
-//Import Shit. Not Important
+//Import Shit. Not Important (ok it's important but ignore that)
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.hardware.DcMotor;
